@@ -1,8 +1,14 @@
 # JMeter results / reports
-results/
 *.jtl
 *.log
 jmeter.log
+
+# k6 local binary
+tools/
+
+# API clone / node
+node_modules/
+.npm-cache/
 
 # OS / editor
 .DS_Store
